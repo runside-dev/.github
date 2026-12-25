@@ -12,6 +12,7 @@ Runside is a fast, privacy-first companion for checking CPU, memory, disk, local
 - **Product Hub & Releases:** [runside-dev/runside](https://github.com/runside-dev/runside)
 - **Homebrew Tap:** [runside-dev/homebrew-tap](https://github.com/runside-dev/homebrew-tap)
 - **Agent Skills:** [runside-dev/skills](https://github.com/runside-dev/skills)
+- **X:** [@runsidedev](https://x.com/runsidedev)
 
 ## Security
 
