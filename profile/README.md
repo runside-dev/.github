@@ -22,4 +22,4 @@ Runside is a fast, privacy-first companion for checking CPU, memory, disk, dev s
 
 ---
 
-*Public repositories in `runside-dev` are synced and released automatically by the Runside Release App.*
+*Built by [Omsome](https://omsome.com). Public repositories in `runside-dev` are synced and released automatically by the Runside Release App.*
